@@ -1,0 +1,140 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Okikiola Benea — Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="shortcut icon" href="./Images/Benea.png" type="image/x-icon">
+  <meta name="description" content=" Benea — Web developer, designer, and creator. Modern, responsive websites with clean, elegant design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  
+</head>
+<body>
+  <header>
+    <i class="fa-solid fa-bars"></i>
+    <div class="container nav">
+      <div class="brand">Okikiola<span>.</span>Benea</div>
+      
+       <div class="menu-list">
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+         <!-- <a href="./realportfolio.html">More About me</a> -->
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <!-- <i class="fa-solid fa-bars"></i> -->
+      </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" role="banner">
+      <div class="hero-inner">
+        <span class="eyebrow">Web Developer • Designer • Creator</span>
+        <h1 class="title">Hello, I’m Okikiola — I build modern, responsive websites with clean, elegant design.</h1>
+        <p class="subtitle">I’m currently studying at SQI College of ICT and passionate about creating human‑centered web experiences that help society and make the web safer.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#projects">See Projects</a>
+          <a class="btn btn-ghost" href="#contact">Hire Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about">
+        <img src="images/big-kiki.jpg" alt="Portrait of Okikiola Benea"/>
+        <div class="card">
+          <h3>Who I Am</h3>
+          <p>
+            I specialize in building responsive, accessible websites. I enjoy solving problems with HTML & CSS,
+            designing clean UIs, and turning ideas into real products for people to use.
+          </p>
+          <p class="muted small">Tip: Replace <code>images/profile.jpg</code> with your photo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="card">
+        <div class="skills" aria-label="Skill tags">
+          <span class="chip">HTML5</span>
+          <span class="chip">CSS3</span>
+          <span class="chip">Responsive Design</span>
+          <span class="chip">Flexbox & Grid</span>
+          <span class="chip">Accessibility (a11y)</span>
+          <span class="chip">Figma → Code</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container">
+      <h2 class="section-title">Selected Projects</h2>
+
+      <article class="card project" aria-labelledby="p1-title">
+        <img src="images/air.jpg" alt="Screenshot of a modern portfolio website project"/>
+        <div>
+          <h3 id="p1-title">Modern Portfolio</h3>
+          <p class="muted">A sleek portfolio template with a hero background image, responsive grid, and accessible navigation — built with only HTML & CSS.</p>
+          <p><strong>Stack:</strong> HTML, CSS Grid, Flexbox</p>
+        </div>
+      </article>
+
+      <article class="card project" aria-labelledby="p2-title" style="margin-top:1rem">
+        <img src="images/laptop.jpg" alt="Screenshot of a blog layout project"/>
+        <div>
+          <h3 id="p2-title">Blog Layout</h3>
+          <p class="muted">A content‑first blog layout with typographic scale, code-friendly styles, and dark theme.</p>
+          <p><strong>Stack:</strong> HTML, CSS, Typography</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="card contact-card">
+        <form action="#" method="post">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" placeholder="Tell me about your project…" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="small">This is a demo form. To make it work without JavaScript, connect it to a form service (e.g., Formspree or Netlify Forms). Benea</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <!-- <section class="contact2">
+    <p> <i class="fa-solid fa-envelope"></i> <a href="mailto:victorokikiola82@gmail.com">victorokikiola82</a></p>
+    <p><a href="08158084593">08158084593</a></p>
+
+  </section> -->
+
+  <footer>
+    <div class="container">
+      <p>© <span id="y"></span> Okikiola Benea. All rights reserved.</p>
+      <p class="credits">Built with semantic HTML & modern CSS. Background image set with <code>background: linear-gradient(), url()</code>.</p>
+    </div>
+  </footer>
+
+  
+</body>
+</html>
